@@ -26,7 +26,7 @@ function mostrarFoto(indice) {
   botoesMapa[fotoAtual].removeAttribute('aria-current');
   fotoAtual = indice;
 
-  // A câmera fica no centro da esfera. Trocar a textura muda a vista do local.
+
   panorama.setAttribute('src', `#foto-${ponto.id}`);
   panorama.setAttribute('rotation', `0 ${ponto.rotacao} 0`);
   statusDoPonto.textContent = ponto.nome;
