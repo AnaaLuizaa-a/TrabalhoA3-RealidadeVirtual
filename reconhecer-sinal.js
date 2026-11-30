@@ -30,7 +30,7 @@ function temMolduraEscura(imagem, x, y, w, h) {
     if (lidos > 0 && escuros / lidos >= 0.45) ladosEscuros++;
   }
 
-  // A luz precisa ter fundo de semáforo em pelo menos três lados.
+
   return ladosEscuros >= 3;
 }
 
@@ -45,7 +45,7 @@ function reconhecerSinal(imagem) {
     cores[i] = corDaLuz(pixels[offset], pixels[offset + 1], pixels[offset + 2]);
   }
 
-  // Agrupa pixels vizinhos da mesma cor para localizar a luz no quadro.
+ 
   for (let inicio = 0; inicio < cores.length; inicio++) {
     const cor = cores[inicio];
     if (!cor) continue;
