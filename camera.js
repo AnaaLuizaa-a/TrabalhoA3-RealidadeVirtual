@@ -112,7 +112,7 @@
     if (origem === 'webcam') desenharWebcam();
     else desenharSimulacao();
 
-    // Lê os pixels antes de desenhar a sobreposição, para a legenda não virar entrada da análise.
+ 
     const { x, y, w, h } = recorte;
     pixels.drawImage(quadro, x, y, w, h, 0, 0, amostra.width, amostra.height);
     const imagem = pixels.getImageData(0, 0, amostra.width, amostra.height);
